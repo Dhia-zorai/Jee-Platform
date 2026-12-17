@@ -1,0 +1,5 @@
+
+bob;1234;Velo vintage:120.0|Lampe de bureau:15.5
+alice;abcd;
+tom;pass;Livre Java EE:20
+sabir;pass;Ordinateur portable:500.0|Casque audio:50.0
